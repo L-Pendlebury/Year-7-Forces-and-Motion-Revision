@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forces and Motion revision</title>
+<meta name="claude:search" content="A Year 7 science revision page on Forces and Motion for ISEB 13+ Common Entrance. Pupils read illustrated key learning notes, study key terms, flip flashcards, complete a drag-and-drop gap fill and answer exam-style questions with mark schemes and self-assessment. Navy header with sky-blue accents and tabbed sections, like a revision website or study guide.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,700;0,900;1,300&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0b1f3a;--navy-mid:#12305c;--accent:#38bdf8;--accent-dk:#0284c7;--sky:light-dark(#e0f2fe,#13304f);--bg:light-dark(#f5f0e8,#0c1626);--card:light-dark(#ffffff,#142238);--ink:light-dark(#1a1a2e,#e6edf5);--muted:light-dark(#5b6575,#9fb0c4);--border:light-dark(#c8d8d8,#26405f);--ok:light-dark(#1e8f4e,#4ade80);--bad:light-dark(#c0392b,#f87171);--amber:light-dark(#fff6e0,#3a2e12);--amber-ink:light-dark(#8a5a00,#f5c863)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h2,h3,h4{font-family:'Fraunces',Georgia,serif}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="ah-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b1f3a"/></marker>
+    <marker id="ah-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker>
+    <marker id="ah-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0284c7"/></marker>
+    <marker id="ah-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e8f4e"/></marker>
+  </defs>
+</svg>
+
+<!-- HEADER -->
+<style>
+header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 55%,#1a4a7a 100%);color:#fff;position:relative;overflow:hidden}
+header::before{content:'';position:absolute;top:0;right:0;width:340px;height:100%;background:linear-gradient(180deg,rgba(56,189,248,.18),rgba(56,189,248,.04));clip-path:polygon(30% 0,100% 0,100% 100%,0 100%);pointer-events:none}
+header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),#818cf8 50%,var(--accent))}
+.header-inner{display:flex;align-items:center;gap:2rem;padding:1.8rem max(2rem,16px) 1.4rem;position:relative;z-index:1;max-width:1100px;margin:0 auto}
+.header-text{flex:1}
+.header-badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(56,189,248,.15);border:1px solid rgba(56,189,248,.35);border-radius:99px;padding:.25rem .75rem;font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.7rem}
+.header-badge::before{content:'⬡';font-size:.6rem}
+header h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3rem);font-weight:900;line-height:1.05;letter-spacing:-.02em;margin-bottom:.5rem}
+header h1 span{color:var(--accent)}
+.header-sub{font-size:.85rem;color:rgba(255,255,255,.6)}
+.header-art{width:190px;flex:none;opacity:.95}
+@media(max-width:620px){.header-art{display:none}}
+.progress-row{display:flex;align-items:center;gap:1rem;padding:0 max(2rem,16px) 1rem;position:relative;z-index:1;max-width:1100px;margin:0 auto}
+.progress-label{font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.55);white-space:nowrap}
+.progress-wrap{flex:1;background:rgba(255,255,255,.12);border-radius:99px;height:6px;overflow:hidden}
+.progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--accent),#818cf8);border-radius:99px;transition:width .5s}
+#pctLabel{font-family:'DM Mono',monospace;font-size:.75rem;color:rgba(255,255,255,.7);min-width:3ch}
+</style>
+<header>
+  <div class="header-inner">
+    <div class="header-text">
+      <div class="header-badge">ISEB CE · Year 7 Physics</div>
+      <h1>Forces <span>and Motion</span></h1>
+      <div class="header-sub">Key Learning &nbsp;·&nbsp; Key Terms &nbsp;·&nbsp; Flashcards &nbsp;·&nbsp; Gap Fill &nbsp;·&nbsp; Questions</div>
+    </div>
+    <svg class="header-art" viewBox="0 0 200 130" aria-hidden="true">
+      <rect x="20" y="96" width="170" height="4" rx="2" fill="rgba(255,255,255,.35)"/>
+      <rect x="70" y="56" width="70" height="40" rx="6" fill="#38bdf8" opacity=".9"/>
+      <line x1="140" y1="76" x2="192" y2="76" stroke="#fff" stroke-width="4" marker-end="url(#ah-b)"/>
+      <line x1="70" y1="76" x2="44" y2="76" stroke="#f87171" stroke-width="4" marker-end="url(#ah-r)"/>
+      <line x1="105" y1="56" x2="105" y2="18" stroke="#a5b4fc" stroke-width="4" marker-end="url(#ah-n)"/>
+      <line x1="105" y1="96" x2="105" y2="126" stroke="#a5b4fc" stroke-width="4" marker-end="url(#ah-n)"/>
+    </svg>
+  </div>
+  <div class="progress-row">
+    <span class="progress-label">Progress</span>
+    <div class="progress-wrap"><div class="progress-bar" id="overallBar"></div></div>
+    <span id="pctLabel">0%</span>
+  </div>
+</header>
+
+<!-- TABS -->
+<style>
+.tab-nav{display:flex;background:var(--navy);border-top:1px solid rgba(255,255,255,.06);overflow-x:auto;scrollbar-width:none;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+.tab-nav::-webkit-scrollbar{display:none}
+.tab-btn{flex:none;padding:.9rem 1.2rem;min-height:48px;background:transparent;border:0;border-bottom:3px solid transparent;color:rgba(255,255,255,.55);font-weight:600;font-size:.9rem;white-space:nowrap}
+.tab-btn:hover{color:rgba(255,255,255,.85)}
+.tab-btn.active{color:#7dd3fc;border-bottom-color:var(--accent)}
+main{max-width:940px;margin:0 auto;padding:2rem max(1.5rem,16px) 4rem}
+.section{display:none}.section.active{display:block}
+.section-title{font-family:'Fraunces',serif;font-size:1.7rem;font-weight:700;color:#38bdf8;margin-bottom:.3rem;line-height:1.15}
+.section-intro{color:var(--muted);margin-bottom:1.4rem}
+.btn{border-radius:8px;padding:.6rem 1.1rem;min-height:44px;font-weight:600;border:1.5px solid var(--navy-mid)}
+.btn-primary{background:var(--navy-mid);color:#fff}
+.btn-secondary{background:var(--card);color:var(--ink);border-color:var(--border)}
+.action-row{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-top:1.4rem}
+.score-badge{font-family:'DM Mono',monospace;font-weight:500;color:var(--accent-dk);font-size:.95rem}
+</style>
+<nav class="tab-nav" aria-label="Revision sections">
+  <button class="tab-btn active" data-tab="keylearning">📚 Key Learning</button>
+  <button class="tab-btn" data-tab="keyterms">📖 Key Terms</button>
+  <button class="tab-btn" data-tab="flashcards">🃏 Flashcards</button>
+  <button class="tab-btn" data-tab="gapfill">✏️ Gap Fill</button>
+  <button class="tab-btn" data-tab="questions">📝 Questions</button>
+</nav>
+
+<main>
+
+<!-- KEY LEARNING -->
+<style>
+.eq-strip{background:var(--navy);border-radius:12px;padding:1rem 1.2rem;margin-bottom:1.6rem;color:#fff}
+.eq-strip-label{display:block;font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#38bdf8;margin-bottom:.6rem}
+.eq-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:.5rem}
+.eq{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:.5rem .75rem;font-size:.92rem}
+.eq b{color:#7dd3fc;font-weight:700}
+.eq small{display:block;color:rgba(255,255,255,.55);font-size:.78rem}
+.kl-tools{display:flex;justify-content:flex-end;margin-bottom:.6rem}
+.link-btn{background:none;border:0;color:var(--accent-dk);font-weight:600;font-size:.88rem;min-height:44px;padding:0 .3rem}
+.topic-card{background:var(--card);border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.07);border:1px solid var(--border);overflow:hidden;margin-bottom:1rem}
+.topic-header{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;width:100%;background:none;border:0;color:inherit;text-align:left}
+.topic-header:hover{background:var(--sky)}
+.topic-num{width:44px;height:44px;flex:none;border-radius:10px;background:var(--sky);color:var(--accent-dk);display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:1.3rem}
+.topic-header h3{flex:1;font-size:1.12rem;font-weight:700;line-height:1.25}
+.topic-header h3 small{display:block;font-family:'DM Sans',sans-serif;font-weight:400;font-size:.82rem;color:var(--muted);margin-top:.15rem}
+.chev{color:var(--muted);transition:transform .25s}
+.topic-card.open .chev{transform:rotate(180deg)}
+.topic-body{display:none;padding:.4rem 1.4rem 1.4rem;border-top:1px solid var(--border)}
+.topic-card.open .topic-body{display:block}
+.topic-body h4{font-size:1.02rem;margin:1.1rem 0 .4rem;color:var(--ink)}
+.topic-body p{margin-bottom:.6rem}
+.topic-body ul{margin:0 0 .7rem 1.2rem}
+.topic-body li{margin-bottom:.3rem}
+.diagram{background:#fff;border:1px solid #d6e3ea;border-radius:10px;padding:.8rem;margin:1rem 0;color:#0b1f3a}
+.diagram svg{display:block;width:100%;height:auto;max-width:620px;margin:0 auto}
+.diagram figcaption{font-size:.84rem;color:#475569;text-align:center;margin-top:.4rem}
+.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem;margin:.8rem 0}
+.mini-card{border:1.5px solid var(--border);border-radius:10px;padding:.9rem 1rem;background:var(--card)}
+.mini-card h5{font-family:'DM Sans',sans-serif;font-size:.95rem;margin-bottom:.35rem;color:var(--accent-dk)}
+.mini-card ul{margin:0 0 0 1.1rem;font-size:.93rem}
+.tip{background:var(--amber);border-left:4px solid #e8a838;border-radius:8px;padding:.75rem 1rem;margin:1rem 0;font-size:.94rem}
+.tip strong:first-child{color:var(--amber-ink);display:block;margin-bottom:.15rem}
+.schol{background:var(--sky);border:1.5px dashed var(--accent-dk);border-radius:10px;padding:.9rem 1rem;margin:1rem 0}
+.schol-tag{display:inline-block;background:var(--accent-dk);color:#fff;font-size:.72rem;font-weight:700;border-radius:99px;padding:.1rem .6rem;margin-bottom:.4rem}
+.worked{border:1.5px solid var(--border);border-radius:10px;padding:.8rem 1rem;margin:.8rem 0;font-size:.95rem}
+.worked b{color:var(--accent-dk)}
+table.data{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6rem 0}
+table.data th,table.data td{border:1px solid var(--border);padding:.45rem .6rem;text-align:left}
+table.data th{background:var(--sky)}
+.bars{display:grid;gap:.55rem;margin:.8rem 0}
+.bar-row{display:grid;grid-template-columns:4.5rem minmax(0,1fr) 3.6rem;align-items:center;gap:.6rem;font-size:.9rem}
+.bar-track{display:flex;height:26px;border-radius:6px;overflow:hidden;background:var(--sky)}
+.seg{display:flex;align-items:center;justify-content:center;color:#fff;font-size:.78rem;font-weight:700;white-space:nowrap;overflow:hidden}
+.seg.t{background:#38bdf8;color:#0b1f3a}.seg.b{background:#12305c}.seg.w{background:#0284c7}
+.bar-total{font-family:'DM Mono',monospace;font-weight:500}
+.legend{display:flex;flex-wrap:wrap;gap:1rem;font-size:.85rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:.35rem;vertical-align:-1px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:.6rem;margin:.6rem 0;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:.6rem .75rem;font-size:.9rem}
+.step b{display:block;color:var(--accent-dk)}
+</style>
+<div id="keylearning" class="section active">
+  <h2 class="section-title">Key Learning</h2>
+  <p class="section-intro">Click each topic to open it. Learn the equations in the box below – they are not given in the exam.</p>
+
+  <div class="eq-strip">
+    <span class="eq-strip-label">Equations to learn</span>
+    <div class="eq-list">
+      <div class="eq"><b>speed = distance ÷ time</b><small>m/s = m ÷ s &nbsp;(or km/h = km ÷ h)</small></div>
+      <div class="eq"><b>weight = mass × g</b><small>N = kg × N/kg &nbsp;(g = 10 N/kg on Earth)</small></div>
+      <div class="eq"><b>extension = stretched length − original length</b><small>cm or m</small></div>
+      <div class="eq"><b>stopping distance = thinking + braking distance</b><small>m</small></div>
+      <div class="eq"><b>acceleration = change in speed ÷ time</b><small>m/s² &nbsp;(scholarship)</small></div>
+    </div>
+  </div>
+
+  <div class="kl-tools"><button class="link-btn" id="toggleAll">Open all topics</button></div>
+
+  <!-- 1 -->
+  <div class="topic-card open">
+    <button class="topic-header" aria-expanded="true"><span class="topic-num">1</span><h3>Forces and their effects<small>Contact and non-contact forces, newtons, force arrows</small></h3><span class="chev">▼</span></button>
+    <div class="topic-body">
+      <p>A <strong>force</strong> is a push or a pull. Forces are measured in <strong>newtons (N)</strong> using a <strong>newton meter</strong> (forcemeter), which has a spring inside that stretches more as the force gets bigger.</p>
+      <h4>What forces can do</h4>
+      <ul>
+        <li>Change the <strong>speed</strong> of an object – make it start, speed up, slow down or stop.</li>
+        <li>Change the <strong>direction</strong> an object moves in.</li>
+        <li>Change the <strong>shape</strong> of an object – stretch, squash, bend or twist it.</li>
+      </ul>
+      <div class="two-col">
+        <div class="mini-card"><h5>Contact forces – objects must touch</h5><ul><li>friction</li><li>air resistance and water resistance (drag)</li><li>upthrust</li><li>reaction (normal) force</li><li>tension</li></ul></div>
+        <div class="mini-card"><h5>Non-contact forces – act at a distance</h5><ul><li>gravity (weight)</li><li>magnetic force</li><li>electrostatic (static electricity) force</li></ul></div>
+      </div>
+      <h4>Drawing force arrows</h4>
+      <figure class="diagram">
+        <svg viewBox="0 0 520 250" role="img" aria-label="A box on the floor with four labelled force arrows">
+          <line x1="40" y1="170" x2="480" y2="170" stroke="#0b1f3a" stroke-width="3"/>
+          <g stroke="#94a3b8" stroke-width="1.5">
+            <line x1="60" y1="170" x2="48" y2="184"/><line x1="100" y1="170" x2="88" y2="184"/><line x1="140" y1="170" x2="128" y2="184"/><line x1="180" y1="170" x2="168" y2="184"/><line x1="340" y1="170" x2="328" y2="184"/><line x1="380" y1="170" x2="368" y2="184"/><line x1="420" y1="170" x2="408" y2="184"/><line x1="460" y1="170" x2="448" y2="184"/>
+          </g>
+          <rect x="220" y="110" width="80" height="60" rx="4" fill="#bae6fd" stroke="#0b1f3a" stroke-width="2"/>
+          <line x1="300" y1="140" x2="400" y2="140" stroke="#0284c7" stroke-width="5" marker-end="url(#ah-b)"/>
+          <text x="408" y="145" font-size="15" font-weight="700" fill="#0284c7">Push 20 N</text>
+          <line x1="220" y1="160" x2="180" y2="160" stroke="#c0392b" stroke-width="5" marker-end="url(#ah-r)"/>
+          <text x="172" y="150" font-size="15" font-weight="700" fill="#c0392b" text-anchor="end">Friction 8 N</text>
+          <line x1="260" y1="170" x2="260" y2="232" stroke="#0b1f3a" stroke-width="5" marker-end="url(#ah-n)"/>
+          <text x="270" y="228" font-size="15" font-weight="700" fill="#0b1f3a">Weight 12 N</text>
+          <line x1="260" y1="110" x2="260" y2="48" stroke="#1e8f4e" stroke-width="5" marker-end="url(#ah-g)"/>
+          <text x="270" y="56" font-size="15" font-weight="700" fill="#1e8f4e">Reaction 12 N</text>
+        </svg>
+        <figcaption>Vertical forces are balanced (12 N up, 12 N down). Horizontal forces are unbalanced: 20 − 8 = 12 N to the right, so the box speeds up to the right.</figcaption>
+      </figure>
+      <ul>
+        <li>Start the arrow <strong>on the object</strong> and point it the way the force acts.</li>
+        <li>Make <strong>bigger forces longer</strong> arrows.</li>
+        <li>Label each arrow with the <strong>name</strong> of the force and its <strong>size in N</strong>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="topic-card">
+    <button class="topic-header" aria-expanded="false"><span class="topic-num">2</span><h3>Balanced and unbalanced forces<small>Resultant force and what happens to motion</small></h3><span class="chev">▼</span></button>
+    <div class="topic-body">
+      <p>The <strong>resultant force</strong> is the single force that has the same effect as all the forces acting together.</p>
+      <ul>
+        <li>Forces in <strong>opposite</strong> directions: <strong>subtract</strong> the smaller from the bigger.</li>
+        <li>Forces in the <strong>same</strong> direction: <strong>add</strong> them.</li>
+      </ul>
+      <figure class="diagram">
+        <svg viewBox="0 0 580 200" role="img" aria-label="Balanced forces of 30 newtons each way, and unbalanced forces of 30 and 50 newtons">
+          <text x="140" y="32" font-size="17" font-weight="700" text-anchor="middle" fill="#0b1f3a">Balanced</text>
+          <rect x="110" y="60" width="60" height="50" rx="4" fill="#bae6fd" stroke="#0b1f3a" stroke-width="2"/>
+          <line x1="110" y1="85" x2="50" y2="85" stroke="#c0392b" stroke-width="5" marker-end="url(#ah-r)"/>
+          <line x1="170" y1="85" x2="230" y2="85" stroke="#0284c7" stroke-width="5" marker-end="url(#ah-b)"/>
+          <text x="80" y="72" font-size="14" font-weight="700" fill="#c0392b" text-anchor="middle">30 N</text>
+          <text x="200" y="72" font-size="14" font-weight="700" fill="#0284c7" text-anchor="middle">30 N</text>
+          <text x="140" y="145" font-size="14" font-weight="700" text-anchor="middle" fill="#0b1f3a">Resultant = 0 N</text>
+          <text x="140" y="167" font-size="13" text-anchor="middle" fill="#475569">No change in motion</text>
+          <line x1="290" y1="20" x2="290" y2="180" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5"/>
+          <text x="430" y="32" font-size="17" font-weight="700" text-anchor="middle" fill="#0b1f3a">Unbalanced</text>
+          <rect x="380" y="60" width="60" height="50" rx="4" fill="#bae6fd" stroke="#0b1f3a" stroke-width="2"/>
+          <line x1="380" y1="85" x2="320" y2="85" stroke="#c0392b" stroke-width="5" marker-end="url(#ah-r)"/>
+          <line x1="440" y1="85" x2="540" y2="85" stroke="#0284c7" stroke-width="5" marker-end="url(#ah-b)"/>
+          <text x="350" y="72" font-size="14" font-weight="700" fill="#c0392b" text-anchor="middle">30 N</text>
+          <text x="490" y="72" font-size="14" font-weight="700" fill="#0284c7" text-anchor="middle">50 N</text>
+          <text x="430" y="145" font-size="14" font-weight="700" text-anchor="middle" fill="#0b1f3a">Resultant = 20 N to the right</text>
+          <text x="430" y="167" font-size="13" text-anchor="middle" fill="#475569">Speeds up to the right</text>
+        </svg>
+      </figure>
+      <div class="two-col">
+        <div class="mini-card"><h5>Balanced (resultant = 0 N)</h5><ul><li>A still object <strong>stays still</strong>.</li><li>A moving object <strong>keeps moving at a steady speed</strong> in a straight line.</li><li>e.g. a floating boat: weight = upthrust.</li></ul></div>
+        <div class="mini-card"><h5>Unbalanced (resultant not 0 N)</h5><ul><li>The object <strong>speeds up</strong>, <strong>slows down</strong> or <strong>changes direction</strong>.</li><li>It changes in the direction of the resultant force.</li><li>e.g. a car pulling away: driving force &gt; resistive forces.</li></ul></div>
+      </div>
+      <div class="tip"><strong>Common mistake</strong>Balanced forces do <em>not</em> mean an object is still. A car on a motorway at a steady 70 mph has balanced forces: driving force = friction + air resistance.</div>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="topic-card">
+    <button class="topic-header" aria-expanded="false"><span class="topic-num">3</span><h3>Friction, air and water resistance<small>Useful and unwanted friction, streamlining, the friction practical</small></h3><span class="chev">▼</span></button>
+    <div class="topic-body">
+      <p><strong>Friction</strong> acts between two surfaces that slide (or try to slide) over each other. It always <strong>opposes motion</strong> and turns some kinetic energy into <strong>thermal energy</strong> (heat) – rub your hands together to feel it.</p>
+      <div class="two-col">
+        <div class="mini-card"><h5>Friction is useful for…</h5><ul><li>grip between tyres or shoes and the ground</li><li>brakes slowing a bike or car</li><li>striking a match, holding a pencil</li></ul></div>
+        <div class="mini-card"><h5>Friction is a problem when it…</h5><ul><li>wears away moving parts (tyres, gears)</li><li>wastes energy as heat in machines</li><li>makes things harder to move</li></ul></div>
+      </div>
+      <div class="two-col">
+        <div class="mini-card"><h5>To increase friction</h5><ul><li>rougher surfaces, grit on icy roads</li><li>treads on tyres and boots</li></ul></div>
+        <div class="mini-card"><h5>To reduce friction</h5><ul><li>a <strong>lubricant</strong> such as oil</li><li>smooth surfaces, wheels, ball bearings</li></ul></div>
+      </div>
+      <h4>Air and water resistance (drag)</h4>
+      <ul>
+        <li>These are friction forces from air or water pushing against a moving object.</li>
+        <li>They get <strong>bigger as the object moves faster</strong>.</li>
+        <li>A <strong>streamlined</strong> shape lets air or water flow past easily, reducing drag – e.g. fish, racing cars, a cyclist crouching low.</li>
+        <li>Parachutes are designed to have a <em>large</em> air resistance.</li>
+      </ul>
+      <h4>Practical: measuring friction on different surfaces</h4>
+      <figure class="diagram">
+        <svg viewBox="0 0 560 200" role="img" aria-label="A wooden block pulled across a bench by a newton meter">
+          <rect x="20" y="130" width="520" height="16" fill="#d6b88a" stroke="#7c5a2e" stroke-width="2"/>
+          <rect x="40" y="146" width="12" height="44" fill="#a3814f"/><rect x="508" y="146" width="12" height="44" fill="#a3814f"/>
+          <rect x="70" y="122" width="400" height="8" fill="#9ca3af"/>
+          <rect x="100" y="86" width="100" height="36" rx="3" fill="#e0b97c" stroke="#7c5a2e" stroke-width="2"/>
+          <text x="150" y="109" font-size="13" text-anchor="middle" fill="#5b3a12">wooden block</text>
+          <line x1="200" y1="104" x2="262" y2="104" stroke="#0b1f3a" stroke-width="2"/>
+          <rect x="262" y="94" width="140" height="22" rx="11" fill="#fef9c3" stroke="#0b1f3a" stroke-width="2"/>
+          <g stroke="#0b1f3a" stroke-width="1.5"><line x1="285" y1="98" x2="285" y2="106"/><line x1="305" y1="98" x2="305" y2="106"/><line x1="325" y1="98" x2="325" y2="106"/><line x1="345" y1="98" x2="345" y2="106"/><line x1="365" y1="98" x2="365" y2="106"/><line x1="385" y1="98" x2="385" y2="106"/></g>
+          <rect x="300" y="100" width="40" height="10" fill="#c0392b" opacity=".75"/>
+          <line x1="402" y1="104" x2="500" y2="104" stroke="#0284c7" stroke-width="4" marker-end="url(#ah-b)"/>
+          <text x="452" y="94" font-size="13" font-weight="700" fill="#0284c7" text-anchor="middle">pull at a steady speed</text>
+          <text x="332" y="80" font-size="13" text-anchor="middle" fill="#0b1f3a">newton meter</text>
+          <line x1="100" y1="112" x2="56" y2="112" stroke="#c0392b" stroke-width="4" marker-end="url(#ah-r)"/>
+          <text x="70" y="100" font-size="13" font-weight="700" fill="#c0392b" text-anchor="middle">friction</text>
+          <text x="270" y="172" font-size="13" text-anchor="middle" fill="#0b1f3a">surface being tested (e.g. carpet, sandpaper, wood)</text>
+        </svg>
+        <figcaption>Change the surface, measure the force needed to pull the block.</figcaption>
+      </figure>
+      <ul>
+        <li><strong>Independent variable:</strong> type of surface. <strong>Dependent variable:</strong> force needed (N).</li>
+        <li><strong>Control variables:</strong> same block (same mass), same newton meter, pulled at a steady speed, same person.</li>
+        <li>The block is pulled at a <strong>steady speed</strong> because the forces are then <strong>balanced</strong>, so the reading equals the friction force.</li>
+        <li>Repeat each surface three times, leave out any <strong>anomalous</strong> result and calculate a <strong>mean</strong>.</li>
+        <li>Draw a <strong>bar chart</strong>, because the type of surface is a category, not a number.</li>
+      </ul>
+      <div class="schol"><span class="schol-tag">Scholarship</span>
+        <h4 style="margin-top:0">Terminal velocity – a falling skydiver</h4>
+        <div class="steps">
+          <div class="step"><b>1. Jumps out</b>Weight is bigger than air resistance, so she speeds up.</div>
+          <div class="step"><b>2. Falling faster</b>Air resistance increases as speed increases, so she speeds up less quickly.</div>
+          <div class="step"><b>3. Terminal velocity</b>Air resistance = weight. Forces balanced: steady top speed.</div>
+          <div class="step"><b>4. Parachute opens</b>Air resistance becomes bigger than weight, so she slows down.</div>
+          <div class="step"><b>5. New terminal velocity</b>Air resistance falls as she slows until it equals weight again: a slower steady speed for landing.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="topic-card">
+    <button class="topic-header" aria-expanded="false"><span class="topic-num">4</span><h3>Mass, weight and gravity<small>W = m × g and why weight changes on other planets</small></h3><span class="chev">▼</span></button>
+    <div class="topic-body">
+      <div class="two-col">
+        <div class="mini-card"><h5>Mass</h5><ul><li>The amount of matter in an object.</li><li>Measured in <strong>kilograms (kg)</strong> with a balance.</li><li><strong>The same everywhere</strong> in the Universe.</li></ul></div>
+        <div class="mini-card"><h5>Weight</h5><ul><li>The force of gravity pulling on a mass.</li><li>Measured in <strong>newtons (N)</strong> with a newton meter.</li><li><strong>Changes</strong> if gravity changes, e.g. on the Moon.</li></ul></div>
+      </div>
+      <h4>Calculating weight</h4>
+      <p><strong>weight (N) = mass (kg) × gravitational field strength, g (N/kg)</strong>. On Earth, g = 10 N/kg: every kilogram is pulled down with a force of 10 N.</p>
+      <div class="worked"><b>Worked example:</b> A bag of sugar has a mass of 500 g. What is its weight on Earth?<br>Convert first: 500 g ÷ 1000 = 0.5 kg → weight = 0.5 × 10 = <strong>5 N</strong></div>
+      <h4>Weight of a 60 kg pupil around the Solar System</h4>
+      <div class="bars" aria-label="Weight of a 60 kilogram person">
+        <div class="bar-row"><span>Moon</span><div class="bar-track"><div class="seg w" style="width:6.4%"></div></div><span class="bar-total">96 N</span></div>
+        <div class="bar-row"><span>Mars</span><div class="bar-track"><div class="seg w" style="width:14.8%"></div></div><span class="bar-total">222 N</span></div>
+        <div class="bar-row"><span>Earth</span><div class="bar-track"><div class="seg w" style="width:40%"></div></div><span class="bar-total">600 N</span></div>
+        <div class="bar-row"><span>Jupiter</span><div class="bar-track"><div class="seg w" style="width:100%"></div></div><span class="bar-total">1500 N</span></div>
+      </div>
+      <p style="font-size:.85rem;color:var(--muted)">Using approximate values of g: Moon 1.6, Mars 3.7, Earth 10, Jupiter 25 N/kg. The pupil's mass is 60 kg on every one.</p>
+      <h4>Gravity</h4>
+      <ul>
+        <li>Gravity is a non-contact force of attraction between <strong>all</strong> masses.</li>
+        <li>The <strong>bigger the mass</strong>, the stronger the pull; the <strong>further apart</strong>, the weaker the pull.</li>
+        <li>The Moon has less mass than Earth, so its gravity is weaker (about ⅙ of Earth's).</li>
+      </ul>
+      <div class="schol"><span class="schol-tag">Scholarship</span><p style="margin:0">Astronauts on the International Space Station look weightless, but gravity there is still about 90% as strong as on the ground. They are in <strong>free fall</strong>: they and the station are falling around the Earth together, so nothing pushes up on them. "There is no gravity in space" is wrong.</p></div>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="topic-card">
+    <button class="topic-header" aria-expanded="false"><span class="topic-num">5</span><h3>Stretching springs<small>Extension, Hooke's law and the limit of proportionality</small></h3><span class="chev">▼</span></button>
+    <div class="topic-body">
+      <p>Forces can change the <strong>shape</strong> of an object. When you hang masses on a spring, it stretches.</p>
+      <p><strong>extension = stretched length − original length</strong></p>
+      <table class="data">
+        <thead><tr><th>Load (N)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead>
+        <tbody><tr><th>Length (cm)</th><td>5.0</td><td>7.0</td><td>9.0</td><td>11.0</td><td>13.0</td></tr>
+        <tr><th>Extension (cm)</th><td>0.0</td><td>2.0</td><td>4.0</td><td>6.0</td><td>8.0</td></tr></tbody>
+      </table>
+      <figure class="diagram">
+        <svg viewBox="0 0 520 290" role="img" aria-label="Graph of extension against load: a straight line through the origin that curves after the limit of proportionality">
+          <g stroke="#e2e8f0" stroke-width="1"><line x1="130" y1="30" x2="130" y2="240"/><line x1="200" y1="30" x2="200" y2="240"/><line x1="270" y1="30" x2="270" y2="240"/><line x1="340" y1="30" x2="340" y2="240"/><line x1="410" y1="30" x2="410" y2="240"/><line x1="480" y1="30" x2="480" y2="240"/><line x1="60" y1="205" x2="480" y2="205"/><line x1="60" y1="170" x2="480" y2="170"/><line x1="60" y1="135" x2="480" y2="135"/><line x1="60" y1="100" x2="480" y2="100"/><line x1="60" y1="65" x2="480" y2="65"/><line x1="60" y1="30" x2="480" y2="30"/></g>
+          <line x1="60" y1="240" x2="480" y2="240" stroke="#0b1f3a" stroke-width="2"/><line x1="60" y1="240" x2="60" y2="30" stroke="#0b1f3a" stroke-width="2"/>
+          <g font-size="12" fill="#0b1f3a" text-anchor="middle"><text x="60" y="256">0</text><text x="130" y="256">1</text><text x="200" y="256">2</text><text x="270" y="256">3</text><text x="340" y="256">4</text><text x="410" y="256">5</text><text x="480" y="256">6</text></g>
+          <g font-size="12" fill="#0b1f3a" text-anchor="end"><text x="52" y="209">2</text><text x="52" y="174">4</text><text x="52" y="139">6</text><text x="52" y="104">8</text><text x="52" y="69">10</text><text x="52" y="34">12</text></g>
+          <text x="270" y="280" font-size="13" text-anchor="middle" fill="#0b1f3a" font-weight="700">Load (N)</text>
+          <text x="18" y="135" font-size="13" text-anchor="middle" fill="#0b1f3a" font-weight="700" transform="rotate(-90 18 135)">Extension (cm)</text>
+          <path d="M60 240 L340 100 Q380 75 410 47" fill="none" stroke="#0284c7" stroke-width="3"/>
+          <g fill="#0b1f3a"><circle cx="60" cy="240" r="4"/><circle cx="130" cy="205" r="4"/><circle cx="200" cy="170" r="4"/><circle cx="270" cy="135" r="4"/><circle cx="340" cy="100" r="4"/></g>
+          <circle cx="340" cy="100" r="9" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+          <text x="352" y="128" font-size="13" fill="#c0392b" font-weight="700">limit of proportionality</text>
+          <text x="150" y="160" font-size="13" fill="#0284c7" font-weight="700" transform="rotate(-26 150 160)">straight line: Hooke's law</text>
+        </svg>
+      </figure>
+      <ul>
+        <li><strong>Hooke's law:</strong> the extension is <strong>directly proportional</strong> to the load – double the force, double the extension. The graph is a straight line through the origin.</li>
+        <li>After the <strong>limit of proportionality</strong> the line curves: the extension is no longer proportional to the load.</li>
+        <li>If a spring is stretched past its <strong>elastic limit</strong> it will not go back to its original length.</li>
+      </ul>
+      <div class="tip"><strong>Practical tips</strong>Read the ruler at eye level, add masses in equal steps, and measure from the same point on the spring each time. Wear eye protection and keep feet clear of falling masses.</div>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="topic-card">
+    <button class="topic-header" aria-expanded="false"><span class="topic-num">6</span><h3>Speed<small>Calculating speed, units, the trolley practical, relative speed</small></h3><span class="chev">▼</span></button>
+    <div class="topic-body">
+      <div class="two-col" style="align-items:center">
+        <figure class="diagram" style="margin:0">
+          <svg viewBox="0 0 220 210" role="img" aria-label="Formula triangle with distance on top, speed and time below" style="max-width:240px">
+            <polygon points="110,10 10,180 210,180" fill="#e0f2fe" stroke="#0b1f3a" stroke-width="3"/>
+            <line x1="57" y1="100" x2="163" y2="100" stroke="#0b1f3a" stroke-width="3"/>
+            <line x1="110" y1="100" x2="110" y2="180" stroke="#0b1f3a" stroke-width="3"/>
+            <text x="110" y="82" font-size="34" font-weight="700" text-anchor="middle" fill="#0b1f3a" font-family="Fraunces,serif">d</text>
+            <text x="72" y="157" font-size="34" font-weight="700" text-anchor="middle" fill="#0284c7" font-family="Fraunces,serif">s</text>
+            <text x="148" y="157" font-size="34" font-weight="700" text-anchor="middle" fill="#c0392b" font-family="Fraunces,serif">t</text>
+            <text x="110" y="202" font-size="13" text-anchor="middle" fill="#475569">cover the one you want</text>
+          </svg>
+        </figure>
+        <div>
+          <ul>
+            <li><strong>speed = distance ÷ time</strong></li>
+            <li><strong>distance = speed × time</strong></li>
+            <li><strong>time = distance ÷ speed</strong></li>
+            <li>Units: <strong>m/s</strong> (metres per second) or <strong>km/h</strong>.</li>
+            <li><strong>Average speed</strong> = total distance ÷ total time, <em>including</em> any stops.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="worked"><b>Converting units:</b> km → m: × 1000 &nbsp;·&nbsp; minutes → s: × 60 &nbsp;·&nbsp; hours → s: × 3600<br>km/h → m/s: ÷ 3.6. e.g. 72 km/h = 72 000 m ÷ 3600 s = <strong>20 m/s</strong></div>
+      <div class="worked"><b>Worked example:</b> A cyclist travels 1.2 km in 4 minutes. Find her speed in m/s.<br>1.2 km = 1200 m; 4 min = 240 s → speed = 1200 ÷ 240 = <strong>5 m/s</strong></div>
+      <h4>Practical: measuring the speed of a trolley</h4>
+      <figure class="diagram">
+        <svg viewBox="0 0 560 210" role="img" aria-label="A trolley released down a ramp onto a flat runway with start and finish lines">
+          <polygon points="30,60 200,150 30,150" fill="#e2e8f0" stroke="#0b1f3a" stroke-width="2"/>
+          <rect x="200" y="150" width="340" height="10" fill="#cbd5e1" stroke="#0b1f3a" stroke-width="2"/>
+          <line x1="30" y1="160" x2="540" y2="160" stroke="#0b1f3a" stroke-width="2"/>
+          <g transform="rotate(27.9 75 82)"><rect x="55" y="64" width="44" height="18" rx="3" fill="#38bdf8" stroke="#0b1f3a" stroke-width="2"/><circle cx="64" cy="86" r="5" fill="#0b1f3a"/><circle cx="90" cy="86" r="5" fill="#0b1f3a"/></g>
+          <line x1="44" y1="54" x2="58" y2="80" stroke="#c0392b" stroke-width="3"/>
+          <text x="40" y="40" font-size="13" fill="#c0392b" font-weight="700">release line</text>
+          <line x1="200" y1="100" x2="200" y2="150" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <text x="200" y="92" font-size="13" text-anchor="middle" fill="#0284c7" font-weight="700">start of runway</text>
+          <line x1="500" y1="100" x2="500" y2="150" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <text x="500" y="92" font-size="13" text-anchor="middle" fill="#0284c7" font-weight="700">finish line</text>
+          <line x1="204" y1="182" x2="496" y2="182" stroke="#0b1f3a" stroke-width="2" marker-start="url(#ah-n)" marker-end="url(#ah-n)"/>
+          <text x="350" y="202" font-size="13" text-anchor="middle" fill="#0b1f3a">distance measured with a metre rule; time it with a stopwatch</text>
+        </svg>
+      </figure>
+      <ul>
+        <li>Start timing at the <strong>start of the runway</strong>, not at the release line, because the trolley is still speeding up on the ramp. The time must match the distance measured.</li>
+        <li>Stopwatch timing has errors from <strong>human reaction time</strong>. Improve it with <strong>light gates</strong> and a data logger, a longer runway, or repeats and a mean.</li>
+        <li>If you change the <strong>height of the ramp</strong> (independent variable), keep the same trolley, release point and runway length.</li>
+      </ul>
+      <h4>Relative speed</h4>
+      <p>How fast one object moves compared with another. If two cars travel in the <strong>same direction</strong> at 30 m/s and 25 m/s, subtract: relative speed = 5 m/s. If they travel <strong>towards each other</strong>, add: 55 m/s.</p>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="topic-card">
+    <button class="topic-header" aria-expanded="false"><span class="topic-num">7</span><h3>Distance–time graphs<small>Reading the shape of the line and finding speed</small></h3><span class="chev">▼</span></button>
+    <div class="topic-body">
+      <figure class="diagram">
+        <svg viewBox="0 0 520 280" role="img" aria-label="Distance-time graph showing steady speed, stopped, faster and returning sections">
+          <line x1="60" y1="240" x2="490" y2="240" stroke="#0b1f3a" stroke-width="2" marker-end="url(#ah-n)"/>
+          <line x1="60" y1="240" x2="60" y2="22" stroke="#0b1f3a" stroke-width="2" marker-end="url(#ah-n)"/>
+          <text x="275" y="270" font-size="13" text-anchor="middle" fill="#0b1f3a" font-weight="700">Time (s)</text>
+          <text x="22" y="135" font-size="13" text-anchor="middle" fill="#0b1f3a" font-weight="700" transform="rotate(-90 22 135)">Distance from start (m)</text>
+          <polyline points="60,240 170,160 260,160 320,60 470,240" fill="none" stroke="#0284c7" stroke-width="4" stroke-linejoin="round"/>
+          <text x="104" y="186" font-size="13" fill="#0b1f3a" text-anchor="end" font-weight="700">A</text><text x="96" y="204" font-size="12" fill="#475569" text-anchor="end">steady speed</text>
+          <text x="215" y="150" font-size="13" fill="#0b1f3a" text-anchor="middle" font-weight="700">B</text><text x="215" y="182" font-size="12" fill="#475569" text-anchor="middle">stopped (flat)</text>
+          <text x="282" y="100" font-size="13" fill="#0b1f3a" text-anchor="end" font-weight="700">C</text><text x="276" y="118" font-size="12" fill="#475569" text-anchor="end">faster (steeper)</text>
+          <text x="410" y="140" font-size="13" fill="#0b1f3a" font-weight="700">D</text><text x="410" y="158" font-size="12" fill="#475569">returning to start</text>
+        </svg>
+      </figure>
+      <ul>
+        <li><strong>Flat (horizontal) line</strong> – the object is stationary.</li>
+        <li><strong>Straight sloping line</strong> – moving at a steady (constant) speed.</li>
+        <li><strong>Steeper line</strong> – faster. A curve getting steeper means it is speeding up.</li>
+        <li><strong>Line sloping down</strong> – moving back towards the start.</li>
+        <li><strong>Speed = gradient</strong> = distance up ÷ time across, for that section.</li>
+      </ul>
+      <div class="tip"><strong>Exam trap</strong>For the average speed of a whole journey, use total distance ÷ total time. Do not average the speeds of the sections, and do not leave out the time spent stopped.</div>
+      <div class="schol"><span class="schol-tag">Scholarship</span>
+        <h4 style="margin-top:0">Speed–time graphs</h4>
+        <ul style="margin-bottom:0">
+          <li>Flat line – <strong>constant speed</strong> (not stopped!). A line on the time axis means stationary.</li>
+          <li>Sloping up – <strong>accelerating</strong>; sloping down – <strong>decelerating</strong>.</li>
+          <li><strong>Gradient = acceleration</strong> (m/s²) = change in speed ÷ time.</li>
+          <li><strong>Area under the line = distance travelled</strong>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="topic-card">
+    <button class="topic-header" aria-expanded="false"><span class="topic-num">8</span><h3>Stopping distances<small>Thinking distance, braking distance and energy</small></h3><span class="chev">▼</span></button>
+    <div class="topic-body">
+      <p><strong>Stopping distance = thinking distance + braking distance</strong></p>
+      <div class="two-col">
+        <div class="mini-card"><h5>Thinking distance</h5><p style="font-size:.92rem;margin-bottom:.4rem">Distance travelled during the driver's <strong>reaction time</strong>, before the brakes are pressed. Increased by:</p><ul><li>higher speed</li><li>tiredness</li><li>alcohol or drugs</li><li>distractions, e.g. a phone</li></ul></div>
+        <div class="mini-card"><h5>Braking distance</h5><p style="font-size:.92rem;margin-bottom:.4rem">Distance travelled after the brakes are pressed until the car stops. Increased by:</p><ul><li>higher speed</li><li>wet or icy roads (less friction)</li><li>worn tyres or brakes</li><li>a heavier car (more passengers or luggage)</li></ul></div>
+      </div>
+      <h4>Highway Code stopping distances</h4>
+      <div class="legend"><span><i style="background:#38bdf8"></i>thinking distance</span><span><i style="background:#12305c"></i>braking distance</span></div>
+      <div class="bars" id="stopBars"></div>
+      <ul>
+        <li>As speed doubles, thinking distance doubles but braking distance goes up about <strong>four times</strong>.</li>
+        <li>At 70 mph the stopping distance of 96 m is about <strong>24 car lengths</strong> (taking a car as 4 m long).</li>
+      </ul>
+      <h4>Energy when braking</h4>
+      <p>The brakes use <strong>friction</strong> to slow the wheels. The car's <strong>kinetic energy</strong> is transferred to <strong>thermal energy</strong> in the brakes, which get hot, and to the surroundings (with a little sound).</p>
+    </div>
+  </div>
+</div>
+
+<!-- KEY TERMS -->
+<style>
+.vocab-strip{display:flex;flex-wrap:wrap;gap:.5rem;background:var(--navy);border-radius:10px;padding:1rem 1.2rem;margin-bottom:1.2rem}
+.vocab-strip-label{width:100%;font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#38bdf8}
+.vocab-pill{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#f5f0e8;border-radius:4px;padding:.15rem .55rem;font-size:.85rem;font-family:'DM Mono',monospace}
+.search{width:100%;font-size:16px;padding:.7rem .9rem;border-radius:8px;border:1.5px solid var(--border);background:var(--card);color:var(--ink);margin-bottom:1rem}
+.term-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:.8rem}
+.term-card{background:var(--card);border:1.5px solid var(--border);border-radius:10px;padding:1rem 1.2rem}
+.term-word{font-family:'Fraunces',serif;font-size:1.1rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.term-def{font-size:.93rem;line-height:1.55}
+.term-ex{font-size:.85rem;color:var(--muted);font-style:italic;margin-top:.4rem}
+.lvl{font-family:'DM Sans',sans-serif;font-size:.68rem;font-weight:700;background:var(--accent-dk);color:#fff;border-radius:99px;padding:.05rem .5rem;margin-left:.4rem;vertical-align:3px}
+</style>
+<div id="keyterms" class="section">
+  <h2 class="section-title">Key Terms</h2>
+  <p class="section-intro">Learn the meaning of every word. Terms marked Scholarship are for extension.</p>
+  <div class="vocab-strip" id="vocabStrip"><span class="vocab-strip-label">Topic vocabulary</span></div>
+  <input class="search" id="termSearch" type="search" placeholder="Search key terms…" aria-label="Search key terms">
+  <div class="term-grid" id="termGrid"></div>
+</div>
+
+<!-- FLASHCARDS -->
+<style>
+.fc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:.9rem}
+.fc{perspective:900px;height:170px;background:none;border:0;padding:0;text-align:center;color:inherit}
+.fc-inner{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.flipped .fc-inner{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem;gap:.4rem}
+.fc-front{background:linear-gradient(135deg,var(--navy),var(--navy-mid));color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+.fc-front strong{font-family:'Fraunces',serif;font-size:1.2rem;line-height:1.2}
+.fc-front span{font-size:.75rem;color:#7dd3fc}
+.fc-back{background:var(--card);border:2px solid var(--accent);transform:rotateY(180deg);font-size:.88rem;line-height:1.45;overflow:auto;justify-content:center}
+</style>
+<div id="flashcards" class="section">
+  <h2 class="section-title">Flashcards</h2>
+  <p class="section-intro">Say the definition out loud, then tap the card to check.</p>
+  <div class="action-row" style="margin:0 0 1rem">
+    <button class="btn btn-secondary" id="fcShuffle">Shuffle</button>
+    <button class="btn btn-secondary" id="fcReset">Reset all cards</button>
+    <span class="score-badge" id="fcScore"></span>
+  </div>
+  <div class="fc-grid" id="fcGrid"></div>
+</div>
+
+<!-- GAP FILL -->
+<style>
+.word-bank{background:var(--sky);border:1.5px solid var(--border);border-radius:10px;padding:1rem 1.2rem;margin-bottom:1.4rem;position:sticky;top:52px;z-index:5}
+.word-bank-label{display:block;font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-dk);margin-bottom:.5rem}
+.word-bank-words{display:flex;flex-wrap:wrap;gap:.45rem;min-height:40px}
+.chip{background:var(--card);border:1.5px solid var(--accent-dk);border-radius:20px;padding:.35rem .8rem;min-height:40px;font-size:.92rem;color:var(--accent-dk);font-weight:600;touch-action:manipulation}
+.chip.sel{background:var(--accent-dk);color:#fff}
+.gapfill-list{display:grid;gap:.8rem}
+.gapfill-item{background:var(--card);border:1.5px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;line-height:2.2}
+.q-num{display:block;font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);line-height:1.4}
+.gap{display:inline-block;min-width:110px;min-height:34px;padding:0 .6rem;border:0;border-bottom:2.5px dashed var(--accent-dk);background:var(--sky);border-radius:6px 6px 0 0;color:var(--ink);font-weight:700;vertical-align:middle;line-height:34px;text-align:center}
+.gap.over{background:#bae6fd}
+.gap.ok{border-bottom:2.5px solid var(--ok);color:var(--ok);background:light-dark(#e8f8ee,#123323)}
+.gap.bad{border-bottom:2.5px solid var(--bad);color:var(--bad);background:light-dark(#fdecea,#3a1616)}
+.hint{font-size:.85rem;color:var(--muted);margin-top:-.8rem;margin-bottom:1rem}
+</style>
+<div id="gapfill" class="section">
+  <h2 class="section-title">Gap Fill</h2>
+  <p class="section-intro">Drag each word into the right gap – or tap a word, then tap a gap. Tap a placed word to send it back.</p>
+  <p class="hint">There are four more words in the bank than you need.</p>
+  <div class="word-bank">
+    <span class="word-bank-label">Word bank</span>
+    <div class="word-bank-words" id="wordBank"></div>
+  </div>
+  <div class="gapfill-list" id="gapList"></div>
+  <div class="action-row">
+    <button class="btn btn-primary" id="gapCheck">Check answers</button>
+    <button class="btn btn-secondary" id="gapReset">Reset</button>
+    <span class="score-badge" id="gapScore"></span>
+  </div>
+</div>
+
+<!-- QUESTIONS -->
+<style>
+.q-total{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;background:var(--navy);color:#fff;border-radius:12px;padding:.9rem 1.2rem;margin-bottom:1.2rem;position:sticky;top:52px;z-index:5}
+.q-total b{font-family:'Fraunces',serif;font-size:1.5rem;color:#38bdf8}
+.q-total small{color:rgba(255,255,255,.65)}
+.q-card{background:var(--card);border:1.5px solid var(--border);border-radius:12px;margin-bottom:1rem;overflow:hidden}
+.q-card-header{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.6rem 1.1rem;background:var(--sky)}
+.q-label{font-family:'DM Mono',monospace;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-dk);font-weight:500}
+.q-marks{font-size:.78rem;font-weight:700;background:var(--navy-mid);color:#fff;border-radius:99px;padding:.1rem .6rem;white-space:nowrap}
+.q-card-body{padding:1rem 1.1rem}
+.q-text p{margin-bottom:.5rem}
+.q-text .sub{padding-left:1.6rem;text-indent:-1.6rem}
+.q-text table.data{max-width:460px}
+.q-ta{width:100%;font:16px/1.5 'DM Sans',sans-serif;padding:.6rem .8rem;border:1.5px solid var(--border);border-radius:8px;background:var(--bg);color:var(--ink);margin:.4rem 0 .8rem;resize:vertical}
+.reveal-btn{background:none;border:1.5px solid var(--accent-dk);color:var(--accent-dk);border-radius:8px;padding:.45rem 1rem;min-height:44px;font-weight:600}
+.model-answer{display:none;margin-top:.8rem;background:light-dark(#f0f9ff,#0f2740);border-left:4px solid var(--accent);border-radius:8px;padding:.8rem 1rem}
+.model-answer.visible{display:block}
+.ms-point{display:flex;gap:.5rem;margin-bottom:.35rem;font-size:.94rem}
+.ms-tick{color:var(--ok);font-weight:700;flex:none}
+.ms-note{font-size:.85rem;color:var(--amber-ink);font-style:italic;margin-top:.4rem}
+.self-mark{display:none;margin-top:.8rem;border:1.5px solid var(--border);border-radius:10px;overflow:hidden}
+.self-mark.visible{display:block}
+.self-mark-header{background:var(--navy-mid);color:#fff;font-size:.8rem;font-weight:700;padding:.35rem .9rem}
+.self-mark-body{padding:.7rem .9rem;display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
+.self-mark-body p{width:100%;font-size:.88rem;color:var(--muted)}
+.mark-btn{width:44px;height:44px;border-radius:8px;border:1.5px solid var(--border);background:var(--card);color:var(--ink);font-weight:700}
+.mark-btn.chosen{background:var(--accent-dk);border-color:var(--accent-dk);color:#fff}
+.mark-out{font-family:'DM Mono',monospace;color:var(--muted);margin-left:.2rem}
+.mark-fb{width:100%;font-size:.88rem;font-weight:600}
+.q-diagram{background:#fff;border:1px solid #d6e3ea;border-radius:10px;padding:.6rem;margin:.6rem 0;max-width:560px}
+.q-diagram svg{display:block;width:100%;height:auto}
+</style>
+<div id="questions" class="section">
+  <h2 class="section-title">Exam Questions</h2>
+  <p class="section-intro">Write your answer, click 'Show mark scheme' to check it, then award yourself marks honestly. Use g = 10 N/kg.</p>
+  <div class="q-total"><span>Your score <small id="qAnswered"></small></span><span><b id="qScore">0</b> <span id="qMax"></span></span></div>
+  <div id="qList"></div>
+</div>
+
+</main>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+/* ---------- Tabs ---------- */
+$$('.tab-btn').forEach(b => b.addEventListener('click', () => {
+  $$('.tab-btn').forEach(x => x.classList.toggle('active', x === b));
+  $$('.section').forEach(s => s.classList.toggle('active', s.id === b.dataset.tab));
+  window.scrollTo({ top: 0 });
+}));
+
+/* ---------- Topic cards ---------- */
+$$('.topic-header').forEach(h => h.addEventListener('click', () => {
+  const c = h.parentElement; c.classList.toggle('open');
+  h.setAttribute('aria-expanded', c.classList.contains('open'));
+}));
+$('#toggleAll').addEventListener('click', e => {
+  const open = e.target.textContent.startsWith('Open');
+  $$('.topic-card').forEach(c => { c.classList.toggle('open', open); c.querySelector('.topic-header').setAttribute('aria-expanded', open); });
+  e.target.textContent = open ? 'Close all topics' : 'Open all topics';
+});
+
+/* ---------- Stopping distance bars ---------- */
+const SD = [[20,6,6],[30,9,14],[40,12,24],[50,15,38],[60,18,55],[70,21,75]];
+$('#stopBars').innerHTML = SD.map(([v,t,b]) =>
+  `<div class="bar-row"><span>${v} mph</span><div class="bar-track"><div class="seg t" style="width:${t/96*100}%">${t>=9?t+' m':''}</div><div class="seg b" style="width:${b/96*100}%">${b>=10?b+' m':''}</div></div><span class="bar-total">${t+b} m</span></div>`).join('');
+
+/* ---------- Key terms ---------- */
+const T = [
+ ['Force','A push or a pull on an object. Forces can change an object\'s speed, direction or shape.','Kicking a football is a push.'],
+ ['Newton (N)','The unit of force.','An apple weighs about 1 N.'],
+ ['Newton meter','An instrument used to measure force. It contains a spring that stretches more as the force increases. Also called a forcemeter.'],
+ ['Contact force','A force that only acts when objects are touching.','Friction, air resistance, upthrust, reaction, tension.'],
+ ['Non-contact force','A force that acts at a distance, without the objects touching.','Gravity, magnetic force, electrostatic force.'],
+ ['Balanced forces','Forces that are equal in size and act in opposite directions. The resultant force is zero, so the motion does not change.','A book resting on a table.'],
+ ['Unbalanced forces','Forces that do not cancel out. There is a resultant force, so the object speeds up, slows down or changes direction.'],
+ ['Resultant force','The single force that has the same effect as all the forces acting on an object. Subtract forces acting in opposite directions; add forces acting in the same direction.','50 N right and 30 N left give 20 N right.'],
+ ['Friction','A force between two surfaces sliding (or trying to slide) over each other. It always opposes motion and produces heat.'],
+ ['Air resistance','A friction force from the air acting on a moving object. It increases as the object moves faster. Also called drag.'],
+ ['Water resistance','A drag force from water acting on an object moving through it.'],
+ ['Streamlined','Shaped so that air or water flows past easily, reducing air or water resistance.','A fish, a racing car, a cyclist crouching low.'],
+ ['Lubricant','A substance, such as oil, that reduces friction between surfaces.'],
+ ['Upthrust','The upward force from a liquid or gas on an object in it. A floating object has upthrust equal to its weight.'],
+ ['Reaction force','The upward push from a surface on an object resting on it. Also called the normal contact force.'],
+ ['Tension','The pulling force in a stretched rope, string, cable or spring.'],
+ ['Gravity','A non-contact force of attraction between all masses. It is stronger for bigger masses and weaker for objects further apart.'],
+ ['Mass','The amount of matter in an object, measured in kilograms (kg). It is the same everywhere.'],
+ ['Weight','The force of gravity acting on an object\'s mass, measured in newtons (N). weight = mass × g.','A 2 kg bag weighs 20 N on Earth.'],
+ ['Gravitational field strength (g)','The weight of each kilogram of mass, in N/kg.','Earth 10 N/kg; Moon 1.6 N/kg.'],
+ ['Extension','How much longer a spring becomes when stretched: stretched length − original length.','5.0 cm stretched to 9.0 cm: extension 4.0 cm.'],
+ ['Hooke\'s law','The extension of a spring is directly proportional to the force (load) on it, up to the limit of proportionality.','Double the load, double the extension.'],
+ ['Limit of proportionality','The point after which extension is no longer proportional to the load. The graph starts to curve.'],
+ ['Elastic','Returns to its original shape when the force is removed, as long as it is not stretched past its elastic limit.'],
+ ['Speed','How far an object travels in a given time. speed = distance ÷ time, in m/s or km/h.'],
+ ['Average speed','Total distance travelled ÷ total time taken for the whole journey, including any stops.'],
+ ['Distance–time graph','A graph of distance against time. A flat line means stationary; the steeper the line, the faster the object.'],
+ ['Gradient','The steepness of a line on a graph. The gradient of a distance–time graph is the speed.'],
+ ['Relative speed','The speed of one object compared with another. Same direction: subtract the speeds. Opposite directions: add them.'],
+ ['Reaction time','The time between a driver seeing a hazard and pressing the brake – usually about 0.7 s. Made longer by tiredness, alcohol, drugs and distractions.'],
+ ['Thinking distance','The distance a vehicle travels during the driver\'s reaction time, before the brakes are pressed.'],
+ ['Braking distance','The distance a vehicle travels after the brakes are pressed until it stops.'],
+ ['Stopping distance','Thinking distance + braking distance.','At 30 mph: 9 m + 14 m = 23 m.'],
+ ['Kinetic energy','The energy of a moving object. When a car brakes, it is transferred to thermal energy in the brakes.'],
+ ['Anomalous result','A result that does not fit the pattern of the others. It is left out when calculating a mean.'],
+ ['Terminal velocity','The top steady speed of a falling object, reached when air resistance equals weight.','A skydiver before the parachute opens.','S'],
+ ['Acceleration','How quickly speed changes. acceleration = change in speed ÷ time, in m/s².',null,'S'],
+ ['Speed–time graph','A graph of speed against time. The gradient is the acceleration; the area under the line is the distance travelled.',null,'S']
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lvl = t => t[3] ? '<span class="lvl">Scholarship</span>' : '';
+$('#vocabStrip').insertAdjacentHTML('beforeend', T.map(t => `<span class="vocab-pill">${esc(t[0])}</span>`).join(''));
+$('#termGrid').innerHTML = T.map(t => `<div class="term-card" data-s="${esc((t[0]+' '+t[1]).toLowerCase())}"><div class="term-word">${esc(t[0])}${lvl(t)}</div><div class="term-def">${esc(t[1])}</div>${t[2]?`<div class="term-ex">Example: ${esc(t[2])}</div>`:''}</div>`).join('');
+$('#termSearch').addEventListener('input', e => {
+  const q = e.target.value.trim().toLowerCase();
+  $$('.term-card').forEach(c => c.hidden = q && !c.dataset.s.includes(q));
+});
+
+/* ---------- Flashcards ---------- */
+const flipped = new Set();
+function drawCards(order) {
+  $('#fcGrid').innerHTML = order.map(i => `<button class="fc${flipped.has(i)?' flipped':''}" data-i="${i}" aria-label="Flashcard: ${esc(T[i][0])}"><div class="fc-inner"><div class="fc-face fc-front"><strong>${esc(T[i][0])}</strong><span>${T[i][3]?'Scholarship · ':''}tap to flip</span></div><div class="fc-face fc-back">${esc(T[i][1])}</div></div></button>`).join('');
+}
+const fcScore = () => { $('#fcScore').textContent = `Flipped ${flipped.size} / ${T.length}`; };
+drawCards(T.map((_, i) => i)); fcScore();
+$('#fcGrid').addEventListener('click', e => {
+  const c = e.target.closest('.fc'); if (!c) return;
+  c.classList.toggle('flipped'); flipped.add(+c.dataset.i); fcScore(); progress();
+});
+$('#fcShuffle').addEventListener('click', () => {
+  const o = T.map((_, i) => i);
+  for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [o[i], o[j]] = [o[j], o[i]]; }
+  drawCards(o); $$('.fc').forEach(c => c.classList.remove('flipped'));
+});
+$('#fcReset').addEventListener('click', () => { flipped.clear(); $$('.fc').forEach(c => c.classList.remove('flipped')); fcScore(); progress(); });
+
+/* ---------- Gap fill ---------- */
+const G = [
+ 'A force is measured in {newtons} using a {newton meter}.',
+ 'Gravity and magnetism are examples of {non-contact} forces.',
+ 'If the forces on a moving object are {balanced}, it keeps moving at a steady speed in a straight line.',
+ 'The force that acts between two surfaces and always opposes motion is {friction}.',
+ 'A cyclist crouches down to be more {streamlined} and reduce air resistance.',
+ 'Oil is a {lubricant} that reduces friction between moving parts.',
+ 'The amount of matter in an object is its {mass}, measured in {kilograms}.',
+ 'Weight is the force of {gravity} acting on a mass. On Earth, g = 10 N/kg.',
+ 'The {extension} of a spring = stretched length − original length.',
+ 'Speed = distance ÷ {time}.',
+ 'On a distance–time graph, a {horizontal} line shows that the object is stationary.',
+ 'The steeper the line on a distance–time graph, the {faster} the object is moving.',
+ 'Stopping distance = {thinking} distance + {braking} distance.',
+ 'Alcohol and tiredness make a driver\'s {reaction time} longer, so the thinking distance increases.',
+ 'When a car brakes, its kinetic energy is transferred to {thermal} energy in the brakes.'
+];
+const EXTRA = ['contact','unbalanced','weight','slower'];
+const answers = G.flatMap(s => [...s.matchAll(/\{(.+?)\}/g)].map(m => m[1]));
+let selChip = null;
+function buildGaps() {
+  $('#gapList').innerHTML = G.map((s, i) => `<div class="gapfill-item"><span class="q-num">Sentence ${String(i+1).padStart(2,'0')}</span>${esc(s).replace(/\{(.+?)\}/g, (_, a) => `<button class="gap" data-a="${a}" aria-label="Empty gap"></button>`)}</div>`).join('');
+  const words = [...answers, ...EXTRA];
+  for (let i = words.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [words[i], words[j]] = [words[j], words[i]]; }
+  $('#wordBank').innerHTML = words.map((w, i) => `<button class="chip" draggable="true" id="chip${i}" data-w="${w}">${w}</button>`).join('');
+  selChip = null; $('#gapScore').textContent = '';
+}
+function place(gap, chip) {
+  if (gap.dataset.cid) returnWord(gap);
+  gap.textContent = chip.dataset.w; gap.dataset.w = chip.dataset.w; gap.dataset.cid = chip.id;
+  gap.setAttribute('aria-label', 'Gap filled with ' + chip.dataset.w);
+  chip.hidden = true; chip.classList.remove('sel'); selChip = null;
+  gap.classList.remove('ok','bad');
+}
+function returnWord(gap) {
+  const c = document.getElementById(gap.dataset.cid); if (c) c.hidden = false;
+  gap.textContent = ''; delete gap.dataset.w; delete gap.dataset.cid;
+  gap.setAttribute('aria-label','Empty gap'); gap.classList.remove('ok','bad');
+}
+$('#wordBank').addEventListener('click', e => {
+  const c = e.target.closest('.chip'); if (!c) return;
+  if (selChip === c) { c.classList.remove('sel'); selChip = null; return; }
+  if (selChip) selChip.classList.remove('sel');
+  selChip = c; c.classList.add('sel');
+});
+$('#wordBank').addEventListener('dragstart', e => { const c = e.target.closest('.chip'); if (c) e.dataTransfer.setData('text/plain', c.id); });
+$('#gapList').addEventListener('click', e => {
+  const g = e.target.closest('.gap'); if (!g) return;
+  if (selChip) place(g, selChip); else if (g.dataset.cid) returnWord(g);
+  progress();
+});
+$('#gapList').addEventListener('dragover', e => { const g = e.target.closest('.gap'); if (g) { e.preventDefault(); g.classList.add('over'); } });
+$('#gapList').addEventListener('dragleave', e => { const g = e.target.closest('.gap'); if (g) g.classList.remove('over'); });
+$('#gapList').addEventListener('drop', e => {
+  const g = e.target.closest('.gap'); if (!g) return; e.preventDefault(); g.classList.remove('over');
+  const c = document.getElementById(e.dataTransfer.getData('text/plain')); if (c) place(g, c); progress();
+});
+$('#gapCheck').addEventListener('click', () => {
+  let n = 0; const gaps = $$('.gap');
+  gaps.forEach(g => { const ok = g.dataset.w === g.dataset.a; g.classList.toggle('ok', ok); g.classList.toggle('bad', !ok && !!g.dataset.w); if (ok) n++; });
+  $('#gapScore').textContent = `${n} / ${gaps.length} correct` + (n === gaps.length ? ' – excellent!' : '');
+  progress();
+});
+$('#gapReset').addEventListener('click', () => { buildGaps(); progress(); });
+buildGaps();
+
+/* ---------- Questions ---------- */
+const dtGraph = `<div class="q-diagram"><svg viewBox="0 0 520 290" role="img" aria-label="Distance-time graph for a cyclist">
+<g stroke="#e2e8f0" stroke-width="1">${Array.from({length:16},(_,k)=>`<line x1="${87.5+27.5*k}" y1="30" x2="${87.5+27.5*k}" y2="260"/>`).join('')}${[221.67,183.33,145,106.67,68.33,30].map(y=>`<line x1="60" y1="${y}" x2="500" y2="${y}"/>`).join('')}</g>
+<line x1="60" y1="260" x2="500" y2="260" stroke="#0b1f3a" stroke-width="2"/><line x1="60" y1="260" x2="60" y2="30" stroke="#0b1f3a" stroke-width="2"/>
+<g font-size="12" fill="#0b1f3a" text-anchor="middle">${[0,10,20,30,40,50,60,70,80].map((t,k)=>`<text x="${60+55*k}" y="276">${t}</text>`).join('')}</g>
+<g font-size="12" fill="#0b1f3a" text-anchor="end">${[0,50,100,150,200,250,300].map((d,k)=>`<text x="54" y="${264-38.33*k}">${d}</text>`).join('')}</g>
+<text x="280" y="290" font-size="13" text-anchor="middle" font-weight="700" fill="#0b1f3a">Time (s)</text>
+<text x="16" y="145" font-size="13" text-anchor="middle" font-weight="700" fill="#0b1f3a" transform="rotate(-90 16 145)">Distance (m)</text>
+<polyline points="60,260 197.5,145 390,145 472.5,30" fill="none" stroke="#0284c7" stroke-width="3.5" stroke-linejoin="round"/>
+<g font-size="15" font-weight="700" fill="#c0392b"><text x="118" y="190">A</text><text x="290" y="135">B</text><text x="420" y="85">C</text></g>
+</svg></div>`;
+const vtGraph = `<div class="q-diagram"><svg viewBox="0 0 520 290" role="img" aria-label="Speed-time graph for a braking car">
+<g stroke="#e2e8f0" stroke-width="1">${[0,1,2,3,4,5,6,7,8,9,10].map(k=>`<line x1="${60+42*k}" y1="30" x2="${60+42*k}" y2="250"/>`).join('')}${[1,2,3,4,5].map(k=>`<line x1="60" y1="${250-44*k}" x2="480" y2="${250-44*k}"/>`).join('')}</g>
+<line x1="60" y1="250" x2="480" y2="250" stroke="#0b1f3a" stroke-width="2"/><line x1="60" y1="250" x2="60" y2="30" stroke="#0b1f3a" stroke-width="2"/>
+<g font-size="12" fill="#0b1f3a" text-anchor="middle">${[0,1,2,3,4,5].map(k=>`<text x="${60+84*k}" y="266">${k}</text>`).join('')}</g>
+<g font-size="12" fill="#0b1f3a" text-anchor="end">${[0,5,10,15,20,25].map((v,k)=>`<text x="54" y="${254-44*k}">${v}</text>`).join('')}</g>
+<text x="270" y="286" font-size="13" text-anchor="middle" font-weight="700" fill="#0b1f3a">Time (s)</text>
+<text x="16" y="140" font-size="13" text-anchor="middle" font-weight="700" fill="#0b1f3a" transform="rotate(-90 16 140)">Speed (m/s)</text>
+<polyline points="60,74 102,74 438,250" fill="none" stroke="#0284c7" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="102" y1="40" x2="102" y2="250" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="108" y="50" font-size="12" fill="#c0392b" font-weight="700">brakes pressed</text>
+</svg></div>`;
+
+const Q = [
+ {t:'Knowledge', m:2, q:'<p>Explain the difference between a contact force and a non-contact force. Give one example of each.</p>',
+  a:['A contact force acts only when objects touch; a non-contact force acts at a distance / without touching.','Correct example of each, e.g. contact: friction, air resistance, upthrust, tension, reaction; non-contact: gravity, magnetic, electrostatic.'],
+  n:'Award the second mark only if both examples are correct.'},
+ {t:'Knowledge', m:2, q:'<p>A book rests on a table and does not move. Name the two forces acting on the book and explain why it does not move.</p>',
+  a:['Weight (gravity) acting downwards and the reaction (normal) force from the table acting upwards.','The forces are equal and opposite / balanced, so the resultant force is zero.']},
+ {t:'Application', m:2, q:'<p>A car has a driving force of 2000 N. The friction and air resistance acting on it add up to 1500 N.</p><p class="sub">(a) Calculate the resultant force on the car and give its direction.</p><p class="sub">(b) Describe what happens to the speed of the car.</p>',
+  a:['(a) 2000 − 1500 = 500 N forwards (direction needed).','(b) The car speeds up (accelerates).']},
+ {t:'Knowledge', m:2, q:'<p>Give one example where friction is useful, and one way of reducing friction where it is unwanted.</p>',
+  a:['Useful: e.g. grip of tyres or shoes on the ground; brakes; holding a pencil; striking a match.','Reducing: e.g. use a lubricant / oil; make surfaces smoother; use wheels or ball bearings.']},
+ {t:'Practical skills', m:3, q:'<p>A pupil pulls a wooden block across sandpaper with a newton meter. She takes four readings:</p><div class="scroll"><table class="data"><tr><th>Reading</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><th>Force (N)</th><td>3.6</td><td>3.8</td><td>5.1</td><td>3.7</td></tr></table></div><p class="sub">(a) Which reading is anomalous?</p><p class="sub">(b) Calculate the mean force, leaving out the anomalous reading.</p><p class="sub">(c) Explain why the block must be pulled at a steady speed.</p>',
+  a:['(a) Reading 3 (5.1 N).','(b) (3.6 + 3.8 + 3.7) ÷ 3 = 3.7 N.','(c) At a steady speed the forces are balanced, so the newton meter reading equals the friction force.']},
+ {t:'Calculation', m:2, q:'<p>A school bag has a mass of 4.5 kg. Calculate its weight on Earth.</p>',
+  a:['weight = mass × g = 4.5 × 10','= 45 N'], n:'Unit needed for the second mark.'},
+ {t:'Calculation', m:3, q:'<p>An astronaut has a mass of 80 kg. On the Moon, g = 1.6 N/kg.</p><p class="sub">(a) Calculate her weight on Earth.</p><p class="sub">(b) Calculate her weight on the Moon.</p><p class="sub">(c) What is her mass on the Moon? Explain your answer.</p>',
+  a:['(a) 80 × 10 = 800 N','(b) 80 × 1.6 = 128 N','(c) 80 kg – mass is the amount of matter, which does not change.']},
+ {t:'Practical skills', m:3, q:'<p>A spring is 4.0 cm long. When a 3 N load is hung on it, it is 10.0 cm long. The spring obeys Hooke\'s law.</p><p class="sub">(a) Calculate the extension of the spring.</p><p class="sub">(b) Predict the extension with a 5 N load.</p><p class="sub">(c) Calculate the length of the spring with the 5 N load.</p>',
+  a:['(a) 10.0 − 4.0 = 6.0 cm','(b) 2.0 cm per newton, so 5 × 2.0 = 10.0 cm','(c) 4.0 + 10.0 = 14.0 cm'], n:'Allow error carried forward from (a) in (b) and (c).'},
+ {t:'Calculation', m:2, q:'<p>A runner completes 400 m in 50 s. Calculate her average speed.</p>',
+  a:['speed = distance ÷ time = 400 ÷ 50','= 8 m/s']},
+ {t:'Calculation', m:2, q:'<p>A train travels at a steady 25 m/s for 2 minutes. Calculate the distance it travels.</p>',
+  a:['Converts time: 2 minutes = 120 s','distance = 25 × 120 = 3000 m (3 km)'], n:'Common error: 25 × 2 = 50 – no marks without converting to seconds.'},
+ {t:'Calculation', m:2, q:'<p>A cheetah can run at 54 km/h. Convert this speed into m/s.</p>',
+  a:['54 km/h = 54 000 m in 3600 s (or 54 ÷ 3.6)','= 15 m/s']},
+ {t:'Graph skills', m:6, q:'<p>The distance–time graph shows a cyclist\'s journey.</p>'+dtGraph+'<p class="sub">(a) Calculate the cyclist\'s speed during section A. [2]</p><p class="sub">(b) Describe the motion of the cyclist during section B. [1]</p><p class="sub">(c) In which section is the cyclist moving fastest? Explain how you can tell. [1]</p><p class="sub">(d) Calculate the average speed for the whole journey. [2]</p>',
+  a:['(a) 150 ÷ 25 (1) = 6 m/s (1)','(b) Stationary / stopped (for 35 s).','(c) Section C – it has the steepest line (gradient).','(d) total distance ÷ total time = 300 ÷ 75 (1) = 4 m/s (1)'],
+  n:'Common error in (d): averaging the speeds of each section, or leaving out the time spent stopped.'},
+ {t:'Application', m:2, q:'<p>Car X travels at 30 m/s and car Y at 25 m/s.</p><p class="sub">(a) What is their relative speed if they travel in the same direction?</p><p class="sub">(b) What is their relative speed if they travel towards each other?</p>',
+  a:['(a) 30 − 25 = 5 m/s','(b) 30 + 25 = 55 m/s']},
+ {t:'Application', m:3, q:'<p>At 50 mph a car has a thinking distance of 15 m and a braking distance of 38 m.</p><p class="sub">(a) Calculate the stopping distance.</p><p class="sub">(b) The driver is very tired. Which distance increases? Explain why.</p><p class="sub">(c) The road is icy. Which distance increases? Explain why.</p>',
+  a:['(a) 15 + 38 = 53 m','(b) Thinking distance – the driver\'s reaction time is longer.','(c) Braking distance – there is less friction between the tyres and the road.']},
+ {t:'Knowledge', m:2, q:'<p>Describe the energy transfer that happens when a moving bicycle brakes to a stop.</p>',
+  a:['Kinetic energy (of the bicycle and rider)…','…is transferred to thermal energy in the brakes / surroundings (and some sound).']},
+ {t:'Scholarship', m:4, q:'<p>A skydiver jumps from a plane. After a while she falls at a steady speed. Later she opens her parachute.</p><p>Explain, in terms of forces, how her speed changes from the moment she jumps until she lands.</p>',
+  a:['At first weight is bigger than air resistance, so she speeds up.','As her speed increases, air resistance increases until it equals her weight: forces balanced, so she reaches terminal velocity (steady speed).','When the parachute opens, air resistance becomes bigger than weight, so she slows down.','Air resistance decreases as she slows until it equals weight again: a new, lower terminal velocity.']},
+ {t:'Scholarship', m:3, q:'<p>A car is travelling at 20 m/s when the driver sees a hazard. The speed–time graph shows what happens next.</p>'+vtGraph+'<p class="sub">(a) Use the graph to find the thinking distance.</p><p class="sub">(b) Use the graph to find the braking distance.</p><p class="sub">(c) Calculate the deceleration while braking.</p>',
+  a:['(a) Area of rectangle: 20 × 0.5 = 10 m','(b) Area of triangle: ½ × 4.0 × 20 = 40 m','(c) 20 ÷ 4.0 = 5 m/s²'], n:'Braking lasts from 0.5 s to 4.5 s = 4.0 s. Total stopping distance = 50 m. Unit needed in (c).'}
+];
+const MAX = Q.reduce((s, q) => s + q.m, 0);
+$('#qMax').textContent = '/ ' + MAX;
+$('#qList').innerHTML = Q.map((q, i) => `<div class="q-card"><div class="q-card-header"><span class="q-label">Question ${i+1} · ${q.t}</span><span class="q-marks">${q.m} mark${q.m>1?'s':''}</span></div><div class="q-card-body"><div class="q-text">${q.q}</div><textarea class="q-ta" id="ans${i}" rows="${q.m>2?4:3}" placeholder="Write your answer here…" aria-label="Your answer to question ${i+1}"></textarea><button class="reveal-btn" data-i="${i}">Show mark scheme</button><div class="model-answer" id="ms${i}"><p style="font-weight:600;margin-bottom:.5rem">${q.a.length===q.m?'Award 1 mark for each point:':'Mark scheme – marks shown in brackets:'}</p>${q.a.map(p=>`<div class="ms-point"><span class="ms-tick">✓</span><span>${p}</span></div>`).join('')}${q.n?`<div class="ms-note">${q.n}</div>`:''}</div><div class="self-mark" id="sm${i}"><div class="self-mark-header">Self assessment</div><div class="self-mark-body"><p>Compare your answer with the mark scheme and award yourself marks honestly.</p>${Array.from({length:q.m+1},(_,k)=>`<button class="mark-btn" data-q="${i}" data-k="${k}">${k}</button>`).join('')}<span class="mark-out">/ ${q.m}</span><div class="mark-fb" id="fb${i}"></div></div></div></div></div>`).join('');
+const marks = {};
+$('#qList').addEventListener('click', e => {
+  const r = e.target.closest('.reveal-btn');
+  if (r) {
+    const i = r.dataset.i, v = $('#ms'+i).classList.toggle('visible');
+    if (v) $('#sm'+i).classList.add('visible');
+    r.textContent = v ? 'Hide mark scheme' : 'Show mark scheme'; progress(); return;
+  }
+  const b = e.target.closest('.mark-btn'); if (!b) return;
+  const i = +b.dataset.q, k = +b.dataset.k, m = Q[i].m;
+  marks[i] = k;
+  $$(`.mark-btn[data-q="${i}"]`).forEach(x => x.classList.toggle('chosen', x === b));
+  const fb = $('#fb'+i);
+  fb.textContent = k === m ? 'Full marks – well done!' : k === 0 ? 'Re-read the key learning for this topic and try again.' : 'Good start – check which mark scheme points you missed.';
+  fb.style.color = k === m ? 'var(--ok)' : k === 0 ? 'var(--bad)' : 'var(--amber-ink)';
+  const tot = Object.values(marks).reduce((s, x) => s + x, 0), n = Object.keys(marks).length;
+  $('#qScore').textContent = tot;
+  $('#qAnswered').textContent = `· ${n} of ${Q.length} marked`;
+});
+
+/* ---------- Progress ---------- */
+function progress() {
+  const total = T.length + answers.length + Q.length;
+  const done = flipped.size + $$('.gap.ok').length + $$('.model-answer.visible').length;
+  const pct = Math.min(100, Math.round(done / total * 100));
+  $('#overallBar').style.width = pct + '%'; $('#pctLabel').textContent = pct + '%';
+}
+progress();
+}
+</script>
+</body>
+</html>
